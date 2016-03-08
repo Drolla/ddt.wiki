@@ -1,4 +1,3 @@
-
 # DDT, Dynamic Debugging for Tcl
 
 DDT, Dynamic Debugging for Tcl, provides dynamic debugging support for Tcl 8.5 or higher. It provides mainly commands to run Tcl files or scripts and to step through them, to define breakpoints, and to access variables in the context of the debugged code.
@@ -7,5 +6,6 @@ DDT instrumentalizes the debugged code by inserting debugging helper commands. T
 
 A simple graphical Tcl debugger is also provided that demonstrates the way the DDT can be used.
 
-![](ddt_debugger.gif)
+[ddt_debugger.gif]
 
+[ddt_debugger.gif]: ddt_debugger.gif
