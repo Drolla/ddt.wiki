@@ -12,4 +12,4 @@ A simple graphical Tcl debugger is also provided that demonstrates the way the D
 
 Start exploring the documentation of the DDT library [DDT]
 
-[DDT]
+[DDT]: DDT#ddt
