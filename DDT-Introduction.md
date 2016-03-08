@@ -10,6 +10,6 @@ A simple graphical Tcl debugger is also provided that demonstrates the way the D
 
 ### What's next
 
-Start exploring the documentation of the DDT library [DDT]
+Start exploring the documentation of the [DDT library]
 
-[DDT]: DDT#ddt
+[DDT library]: DDT#ddt
