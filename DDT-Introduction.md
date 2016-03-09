@@ -6,7 +6,7 @@ DDT instrumentalizes the debugged code by inserting debugging helper commands. T
 
 A simple graphical Tcl debugger is also provided that demonstrates the way the DDT can be used.
 
-(ddt_debugger.gif)
+![](ddt_debugger.gif)
 
 ### What's next
 
