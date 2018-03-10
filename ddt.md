@@ -285,6 +285,37 @@ DDT is configured via the [ddt::Configure] command. The configuration is
 stored by DDT inside the *Config* array variable. DDT uses the following
 configurations:
 
+***
+### Var: ddt::Config(-BreakCallback)
+
+Callback function configuration. Configures the callback function that
+will be called each time the execution of the debugged program is
+stopped.
+
+***
+### Var: ddt::Config(-UseSI)
+
+Slave interpreter setting. If set to 1 (default) a slave interpreter
+will be used.
+
+***
+### Var: ddt::Config(-InitVars)
+
+Initialization variable definition. The variable initializations, defined
+as pairs of variable names/values, will be executed in the context of
+the debugged program prior to the program start.
+
+***
+### Var: ddt::Config(-InitScript)
+
+Initialization script. The defined script will be executed in the
+context of the debugged program prior to the program start.
+
+***
+### Var: ddt::Config(-Mode)
+
+Enables/disables debugging. Default is enable.
+
 ## DDT internal variables
 
 Here is some information about the internal variables.
